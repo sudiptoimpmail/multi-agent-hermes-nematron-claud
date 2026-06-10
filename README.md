@@ -7,10 +7,10 @@ work.
 ```
 Requirement
   → Hermes        architect  (plan folders + task graph)
-  → OpenAI        coder      (generate each file)
+  → Claude        coder      (generate each file)
   → Nemotron      reviewer   (independent correctness review)
   → Nemotron      auditor    (security + complexity)
-  → OpenAI        fixer      (apply all findings)
+  → Claude        fixer      (apply all findings)
   → ruff/mypy     tooling    (real deterministic checks)
   → Nemotron      verifier   (are all requirements satisfied?)
   → Nemotron      approver   (final go / no-go)
@@ -40,8 +40,7 @@ NVIDIA NIM is free (starter credits). OpenAI is paid per token. OpenRouter is
 pay-per-use. A single run of `MAX_TASKS=3` costs roughly $0.05–0.20 in OpenAI
 tokens depending on complexity.
 
-**No OpenAI?** Point CODER/FIXER at any model you have. Every role is
-independently configurable in `.env` — it's all OpenAI-compatible HTTP.
+
 
 ## Run it
 

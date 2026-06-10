@@ -1,0 +1,16 @@
+services:
+  agent:
+    build: .
+    container_name: coding-agent
+    env_file: .env
+    volumes:
+      # Generated code appears in ./workspace on your host
+      - ./workspace:/app/workspace
+      # Report lands next to your compose file
+      - ./:/app/output:ro
+    restart: "no"
+
+# Run:
+#   cp .env.example .env   (fill in keys)
+#   docker compose run --rm agent
+#   docker compose run --rm agent python agent.py "Build a FastAPI blog"
