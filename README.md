@@ -26,19 +26,18 @@ The key ideas that make this better than "generate and done":
 3. **Real tooling** — ruff and mypy give deterministic ground truth that no
    model can argue with.
 4. **The fixer gets all findings at once** — review + security issues fed back
-   to OpenAI in one call.
+   to Claude in one call.
 
 ## Keys you need
 
 | Role | Provider | Get key at |
 |------|----------|-----------|
 | ARCHITECT | OpenRouter | openrouter.ai |
-| CODER / FIXER | OpenAI | platform.openai.com |
+| CODER / FIXER | Claude | - |
 | REVIEWER / AUDITOR / VERIFIER / APPROVER | NVIDIA NIM | build.nvidia.com |
 
-NVIDIA NIM is free (starter credits). OpenAI is paid per token. OpenRouter is
-pay-per-use. A single run of `MAX_TASKS=3` costs roughly $0.05–0.20 in OpenAI
-tokens depending on complexity.
+NVIDIA NIM is free (starter credits). Claude is paid per token. OpenRouter is
+pay-per-use. 
 
 
 
